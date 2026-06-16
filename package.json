@@ -1,0 +1,15 @@
+{
+  "name": "agent-skills-init",
+  "version": "1.0.0",
+  "description": "Standalone package for agent skills like @vudovn/ag-kit init",
+  "main": "index.js",
+  "bin": {
+    "agent-skills": "./bin/init.js",
+    "agent-skills-init": "./bin/init.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Trung-HUST",
+  "license": "MIT"
+}
