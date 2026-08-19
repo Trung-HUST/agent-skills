@@ -1,16 +1,17 @@
-# AG Kit Architecture
+﻿# AG Kit Architecture
 
-> Comprehensive AI Agent Capability Expansion Toolkit — 2026.5.31
+> Comprehensive AI Agent Capability Expansion Toolkit — 2026.8
 
 ---
 
 ## 📋 Overview
 
-AG Kit is a modular system consisting of:
+AG Kit is an enterprise-grade AI Agent engineering toolkit consisting of:
 
-- **20 Specialist Agents** - Role-based AI personas (1 major upgrade in 2026.5.13)
-- **52 Skills** - Domain-specific knowledge modules with conditional loading
-- **13 Workflows** - Slash command procedures
+- **20 Specialist Agents** - Role-based autonomous AI personas
+- **76 Skills** - Domain knowledge, UI/UX intelligence, and scientific engineering methodologies
+- **19 Workflows** - Development lifecycle and orchestration slash commands
+- **7 Shared Engineering Checklists** - Standardized quality gates and checklists
 
 ---
 
@@ -18,13 +19,15 @@ AG Kit is a modular system consisting of:
 
 ```plaintext
 .agents/
-├── ARCHITECTURE.md          # This file
+├── ARCHITECTURE.md          # System blueprint and catalog
 ├── agent/                  # 20 Specialist Agents
-├── skills/                  # 52 Skills (with conditional loading)
-├── workflows/               # 13 Slash Commands
-├── rules/                   # Global Rules
-├── memory/                  # Persistent Memory (2026.5.13)
-└── scripts/                 # Master Validation Scripts
+├── skills/                  # 76 Skills (with progressive disclosure)
+├── workflows/               # 19 Slash Command Workflows
+├── commands/                # 8 TOML Slash Command definitions
+├── references/              # 7 Shared Quality & Architecture Checklists
+├── rules/                   # Global Rules (GEMINI.md, AGENTS.md)
+├── memory/                  # Persistent Cross-Session Memory
+└── scripts/                 # Master Validation & Audit Suites
 ```
 
 ---
@@ -36,277 +39,162 @@ Specialist AI personas for different domains.
 | Agent                    | Focus                      | Skills Used                                              |
 | ------------------------ | -------------------------- | -------------------------------------------------------- |
 | `orchestrator`           | Multi-agent coordination   | parallel-agents, coordinator-mode, memory-system, context-compression, verify-changes |
-| `project-planner`        | Discovery, task planning   | brainstorming, plan-writing, architecture                |
-| `frontend-specialist`    | Web UI/UX                  | frontend-design, nextjs-react-expert, tailwind-patterns |
-| `backend-specialist`     | API, business logic        | api-patterns, nodejs-best-practices, database-design     |
-| `database-architect`     | Schema, SQL                | database-design                                          |
-| `mobile-developer`       | iOS, Android, RN           | mobile-design                                            |
+| `project-planner`        | Discovery, task planning   | brainstorming, plan-writing, spec-driven-development, architecture |
+| `frontend-specialist`    | Web UI/UX Architecture     | frontend-design, ui-ux-pro-max, ui-styling, nextjs-react-expert, tailwind-patterns, design-system |
+| `backend-specialist`     | API, business logic        | api-patterns, api-and-interface-design, nodejs-best-practices, database-design |
+| `database-architect`     | Schema, SQL, migrations    | database-design, deprecation-and-migration               |
+| `mobile-developer`       | iOS, Android, RN, Flutter  | mobile-design, ui-ux-pro-max                             |
 | `game-developer`         | Game logic, mechanics      | game-development                                         |
-| `devops-engineer`        | CI/CD, Docker              | deployment-procedures, server-management                 |
-| `security-auditor`       | Security compliance        | vulnerability-scanner, red-team-tactics                  |
+| `devops-engineer`        | CI/CD, Docker, release     | ci-cd-and-automation, deployment-procedures, shipping-and-launch |
+| `security-auditor`       | Security & hardening       | vulnerability-scanner, security-and-hardening, red-team-tactics |
 | `penetration-tester`     | Offensive security         | red-team-tactics                                         |
-| `test-engineer`          | Testing strategies         | testing-patterns, tdd-workflow, webapp-testing           |
-| `debugger`               | Root cause analysis        | systematic-debugging                                     |
-| `performance-optimizer`  | Speed, Web Vitals          | performance-profiling                                    |
+| `test-engineer`          | Testing & verification     | test-driven-development, testing-patterns, browser-testing-with-devtools, webapp-testing |
+| `debugger`               | Root cause analysis        | systematic-debugging, debugging-and-error-recovery, doubt-driven-development |
+| `performance-optimizer`  | Speed, Core Web Vitals     | performance-optimization, performance-profiling          |
 | `seo-specialist`         | Ranking, visibility        | seo-fundamentals, geo-fundamentals                       |
-| `documentation-writer`   | Manuals, docs              | documentation-templates                                  |
-| `product-manager`        | Requirements, user stories | plan-writing, brainstorming                              |
-| `product-owner`          | Strategy, backlog, MVP     | plan-writing, brainstorming                              |
-| `qa-automation-engineer` | E2E testing, CI pipelines  | webapp-testing, testing-patterns                         |
-| `code-archaeologist`     | Legacy code, refactoring   | clean-code, code-review-checklist                        |
-| `explorer-agent`         | Codebase analysis          | -                                                        |
+| `documentation-writer`   | Manuals, ADRs, specs       | documentation-and-adrs, documentation-templates          |
+| `product-manager`        | Requirements, specs        | interview-me, spec-driven-development, idea-refine       |
+| `product-owner`          | Strategy, backlog, MVP     | plan-writing, idea-refine, brainstorming                 |
+| `qa-automation-engineer` | E2E testing, CI pipelines  | webapp-testing, browser-testing-with-devtools             |
+| `code-archaeologist`     | Legacy code, refactoring   | clean-code, code-simplification, deprecation-and-migration |
+| `explorer-agent`         | Codebase analysis          | context-engineering, source-driven-development           |
 
 ---
 
-## 🧩 Skills (52)
+## 🧩 Skills (76)
 
-Modular knowledge domains that agents can load on-demand based on task context. Each skill has a `when_to_use` frontmatter field for conditional/intelligent loading.
+Modular knowledge domains loaded on-demand using progressive disclosure.
 
-### Frontend, UI & Design
+### 🔬 Scientific Engineering & Lifecycle Disciplines
 
-| Skill                   | Description                                                           |
-| ----------------------- | --------------------------------------------------------------------- |
-| `ui-ux-pro-max`         | UI/UX design intelligence (192 reasoning rules, 79 styles, 22 stacks)  |
-| `frontend-design`       | UI/UX patterns, design systems                                        |
-| `nextjs-react-expert`   | React & Next.js performance optimization (Vercel - 58 rules)          |
-| `web-design-guidelines` | Web UI audit - 100+ rules for accessibility, UX, performance (Vercel) |
-| `tailwind-patterns`     | Tailwind CSS v4 utilities                                             |
-| `ui-styling`            | shadcn/ui components, Tailwind CSS styling & canvas visual design     |
-| `design-system`         | Token architecture, component specifications & presentations          |
-| `banner-design`         | Multi-format creative banner system (social, ads, web, print)         |
-| `brand`                 | Brand voice, visual identity & messaging consistency                  |
-| `design`                | Unified design workflows (logo, CIP, slides, banners, icons, mockups) |
-| `slides`                | Strategic HTML presentation design with Chart.js & data visualization |
+| Skill                             | Description                                                                 |
+| --------------------------------- | --------------------------------------------------------------------------- |
+| `doubt-driven-development`        | Fresh-context adversarial review; actively disproving non-trivial decisions |
+| `source-driven-development`       | Grounding implementation in official docs & citations                       |
+| `spec-driven-development`         | Gated specification & capability map before writing code                   |
+| `interview-me`                    | Socratic requirement interrogation to uncover true user intent              |
+| `context-engineering`             | Context window economics, token pruning & drift prevention                  |
+| `incremental-implementation`      | Vertical slice delivery with atomic commits & test-driven loop              |
+| `code-review-and-quality`         | 5-axis code health review (Correctness, Architecture, Security, Perf, Maint)|
+| `code-simplification`             | Cognitive complexity reduction & removing premature abstractions            |
+| `git-workflow-and-versioning`     | Trunk-based development, semantic commits, release tagging                  |
+| `using-agent-skills`              | Meta-skill for discovering and operating agent skills                       |
 
-### Backend & API
+### 🎨 Frontend, UI/UX & Design Intelligence
 
-| Skill                   | Description                    |
-| ----------------------- | ------------------------------ |
-| `api-patterns`          | REST, GraphQL, tRPC            |
-| `nodejs-best-practices` | Node.js async, modules         |
-| `python-patterns`       | Python standards, FastAPI      |
-| `rust-pro`              | Rust async, systems, type system |
+| Skill                            | Description                                                                 |
+| -------------------------------- | --------------------------------------------------------------------------- |
+| `ui-ux-pro-max`                  | Design intelligence (192 rules, 79 styles, 160+ palettes, BM25 search engine)|
+| `frontend-design`                | Psychology-driven UI/UX design patterns & decision trees                   |
+| `frontend-ui-engineering`        | Component architecture, design system consistency, accessibility           |
+| `nextjs-react-expert`            | React 19 & Next.js performance optimization (58 Vercel rules)              |
+| `web-design-guidelines`          | Web UI audit — 100+ rules for accessibility, UX, performance (Vercel)       |
+| `tailwind-patterns`              | Tailwind CSS v4 CSS-first configuration & design tokens                     |
+| `ui-styling`                     | shadcn/ui components, Tailwind CSS styling & canvas visual design           |
+| `design-system`                  | 3-layer token architecture, component specs, and presentations              |
+| `browser-testing-with-devtools`   | Runtime DevTools inspection: console, network, memory, a11y tree            |
+| `banner-design`                  | Multi-format creative banner system (social, ads, web, print)               |
+| `brand`                          | Brand voice, visual identity & messaging consistency                        |
+| `design`                         | Unified design workflows (logo, CIP, slides, banners, icons, mockups)       |
+| `slides`                         | Strategic HTML presentation design with Chart.js & data visualization       |
 
-### Database
+### ⚙️ Backend, API & Data Layer
 
-| Skill             | Description                 |
-| ----------------- | --------------------------- |
-| `database-design` | Schema design, optimization |
+| Skill                            | Description                                                                 |
+| -------------------------------- | --------------------------------------------------------------------------- |
+| `api-patterns`                   | REST, GraphQL, tRPC standards & validation                                 |
+| `api-and-interface-design`       | API contract design, backward compatibility & error schemas                 |
+| `nodejs-best-practices`          | Node.js asynchronous architecture & module boundaries                       |
+| `python-patterns`                | Python FastAPI, type hinting & PEP standards                                |
+| `rust-pro`                       | Rust async, memory safety & systems architecture                            |
+| `database-design`                | Relational & NoSQL schema design, normalization, indexing                   |
 
-### Cloud & Infrastructure
+### 🚀 DevOps, Observability, CI/CD & Launch
 
-| Skill                   | Description               |
-| ----------------------- | ------------------------- |
-| `deployment-procedures` | CI/CD, deploy workflows   |
-| `server-management`     | Infrastructure management |
+| Skill                            | Description                                                                 |
+| -------------------------------- | --------------------------------------------------------------------------- |
+| `observability-and-instrumentation`| OpenTelemetry, structured logging, distributed tracing, metrics, SLOs      |
+| `shipping-and-launch`            | Production release gates, canary deployments, rollback runbooks, smoke tests|
+| `deprecation-and-migration`      | Strangler Fig pattern, zero-downtime database & code migrations             |
+| `ci-cd-and-automation`           | GitHub Actions, automated pipelines, deployment matrix                       |
+| `deployment-procedures`          | Deployment strategies (Blue/Green, Rolling, Serverless)                     |
+| `server-management`              | Linux server administration, systemd, reverse proxies                       |
 
-### Testing & Quality
+### 🛡️ Security, Testing & Code Quality
 
-| Skill                   | Description              |
-| ----------------------- | ------------------------ |
-| `testing-patterns`      | Jest, Vitest, strategies |
-| `webapp-testing`        | E2E, Playwright          |
-| `tdd-workflow`          | Test-driven development  |
-| `code-review-checklist` | Code review standards    |
-| `lint-and-validate`     | Linting, validation      |
+| Skill                            | Description                                                                 |
+| -------------------------------- | --------------------------------------------------------------------------- |
+| `vulnerability-scanner`          | Security auditing, OWASP Top 10, secret scanning                            |
+| `security-and-hardening`         | Defensive security, input sanitization, CSP, auth hardening                |
+| `red-team-tactics`               | Offensive security simulation & penetration testing                         |
+| `test-driven-development`        | Red-Green-Refactor enforcement & test architecture                          |
+| `testing-patterns`               | Unit, integration & end-to-end testing strategies                           |
+| `webapp-testing`                 | Playwright browser automation & visual regression testing                   |
+| `lint-and-validate`              | Unified linter execution & static type coverage analysis                    |
+| `systematic-debugging`           | 4-step root cause analysis protocol                                         |
+| `debugging-and-error-recovery`   | Error triage, hypothesis validation, stack trace diagnostics                |
+| `clean-code`                     | Universal clean coding standards & maintainability                          |
 
-### Security
+### 📱 Specialist Domains
 
-| Skill                   | Description              |
-| ----------------------- | ------------------------ |
-| `vulnerability-scanner` | Security auditing, OWASP |
-| `red-team-tactics`      | Offensive security       |
-
-### Architecture & Planning
-
-| Skill           | Description                |
-| --------------- | -------------------------- |
-| `app-builder`   | Full-stack app scaffolding |
-| `architecture`  | System design patterns     |
-| `plan-writing`  | Task planning, breakdown   |
-| `brainstorming` | Socratic questioning       |
-
-### Mobile
-
-| Skill           | Description           |
-| --------------- | --------------------- |
-| `mobile-design` | Mobile UI/UX patterns |
-
-### Game Development
-
-| Skill              | Description           |
-| ------------------ | --------------------- |
-| `game-development` | Game logic, mechanics |
-
-### SEO & Growth
-
-| Skill              | Description                   |
-| ------------------ | ----------------------------- |
-| `seo-fundamentals` | SEO, E-E-A-T, Core Web Vitals |
-| `geo-fundamentals` | GenAI optimization            |
-
-### Shell/CLI
-
-| Skill                | Description               |
-| -------------------- | ------------------------- |
-| `bash-linux`         | Linux commands, scripting |
-| `powershell-windows` | Windows PowerShell        |
-
-### Orchestration & Memory (2026.5.13)
-
-| Skill                     | Description                                                 |
-| ------------------------- | ----------------------------------------------------------- |
-| `coordinator-mode`        | Multi-agent orchestration with parallel workers & synthesis  |
-| `memory-system`           | Persistent cross-session memory with MEMORY.md index        |
-| `context-compression`     | Auto-compress context in long sessions                      |
-| `verify-changes`          | Prove code works by running it, not just inspecting         |
-| `batch-operations`        | Multi-file pattern-based modifications                      |
-| `simplify-code`           | Reduce over-engineered complexity                           |
-| `skillify`                | Auto-create skills from repetitive workflows                |
-| `code-review-graph`       | Token-efficient code review via Tree-sitter AST + MCP       |
-
-### Other
-
-| Skill                     | Description               |
-| ------------------------- | ------------------------- |
-| `clean-code`              | Coding standards (Global) |
-| `behavioral-modes`        | Agent personas            |
-| `parallel-agents`         | Multi-agent patterns      |
-| `mcp-builder`             | Model Context Protocol    |
-| `documentation-templates` | Doc formats               |
-| `i18n-localization`       | Internationalization      |
-| `performance-profiling`   | Web Vitals, optimization  |
-| `systematic-debugging`    | Troubleshooting           |
-| `intelligent-routing`     | Request → agent routing   |
+| Skill                            | Description                                                                 |
+| -------------------------------- | --------------------------------------------------------------------------- |
+| `mobile-design`                  | Mobile UI/UX touch targets, gestures & safe area layout                     |
+| `game-development`               | Game loops, physics, mechanics & entity-component systems                   |
+| `seo-fundamentals`               | Technical SEO, E-E-A-T, metadata & structured data                          |
+| `geo-fundamentals`               | Generative Engine Optimization (AI search indexing readiness)               |
+| `i18n-localization`              | Internationalization, RTL support, dynamic locale formatting                |
+| `app-builder`                    | Full-stack application scaffolding across 20+ stacks                        |
+| `architecture`                   | Enterprise software architecture & design patterns                          |
+| `mcp-builder`                    | Model Context Protocol (MCP) server creation                                |
+| `documentation-and-adrs`         | Architecture Decision Records (ADRs) & technical manuals                    |
+| `documentation-templates`        | Standardized technical documentation formats                                |
 
 ---
 
-## 🔄 Workflows (13)
+## 🔄 Workflows (19)
 
-Slash command procedures. Invoke with `/command`.
+Slash command procedures mapping across the development lifecycle:
 
-| Command          | Description                                    |
-| ---------------- | ---------------------------------------------- |
-| `/brainstorm`    | Socratic discovery                             |
-| `/coordinate`    | **NEW** Advanced multi-agent coordination      |
-| `/create`        | Create new features                            |
-| `/debug`         | Debug issues                                   |
-| `/deploy`        | Deploy application                             |
-| `/enhance`       | Improve existing code                          |
-| `/orchestrate`   | Multi-agent coordination                       |
-| `/plan`          | Task breakdown                                 |
-| `/preview`       | Preview changes                                |
-| `/remember`      | **NEW** Save to persistent memory              |
-| `/status`        | Check project status                           |
-| `/test`          | Run tests                                      |
-| `/verify`        | **NEW** Prove code works by running it         |
-
----
-
-## 🎯 Skill Loading Protocol (Conditional)
-
-```plaintext
-User Request → Check `when_to_use` frontmatter → Match? → Load full SKILL.md
-                                                    ↓ No match
-                                                 Skip (save tokens)
+```
+  DEFINE          PLAN           BUILD          VERIFY         REVIEW          SHIP
+ ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐
+ │ /spec│ ───▶ │ /plan│ ───▶ │/build│ ───▶ │/verify│ ───▶ │/review│ ───▶ │ /ship│
+ └──────┘      └──────┘      └──────┘      └──────┘      └──────┘      └──────┘
 ```
 
-### Skill Structure
-
-```plaintext
-skill-name/
-├── SKILL.md           # (Required) Metadata, when_to_use & instructions
-├── scripts/           # (Optional) Python/Bash scripts
-├── references/        # (Optional) Templates, docs
-└── assets/            # (Optional) Images, logos
-```
-
-### Required Frontmatter Fields
-
-```yaml
----
-name: skill-name
-description: What this skill does
-when_to_use: "When to activate. NOT for X."  # 2026.5.13
-allowed-tools: Read, Grep, Glob
----
-```
-
-### Enhanced Skills (with scripts/references)
-
-| Skill               | Files | Coverage                            |
-| ------------------- | ----- | ----------------------------------- |
-| `app-builder`       | 20    | Full-stack scaffolding              |
+| Command          | Description                                                    |
+| ---------------- | -------------------------------------------------------------- |
+| `/spec`          | **Lifecycle** Spec-driven specification before code            |
+| `/plan`          | **Lifecycle** Atomic task breakdown and capability ordering    |
+| `/build`         | **Lifecycle** Incremental TDD implementation (`/build auto`)   |
+| `/test`          | **Lifecycle** Run unit, integration, and E2E test suites       |
+| `/verify`        | **Lifecycle** Prove code works via execution and evidence      |
+| `/review`        | **Lifecycle** 5-axis code quality and health gate              |
+| `/webperf`       | **Lifecycle** Core Web Vitals & performance audit              |
+| `/code-simplify` | **Lifecycle** Cognitive complexity reduction                   |
+| `/ship`          | **Lifecycle** Pre-flight release verification and deploy gate  |
+| `/brainstorm`    | Socratic idea discovery & exploration                          |
+| `/coordinate`    | Multi-agent parallel coordination                              |
+| `/create`        | Scaffolding new components and features                        |
+| `/debug`         | Root cause debugging and diagnostics                           |
+| `/deploy`        | Deployment automation workflows                                |
+| `/enhance`       | Refactoring and code enhancement                               |
+| `/orchestrate`   | Deep multi-agent orchestration loop                            |
+| `/preview`       | Live visual and browser previewing                             |
+| `/remember`      | Persistent memory extraction                                   |
+| `/status`        | Workspace status and capability inspection                     |
 
 ---
 
-## 🛠️ Scripts (2)
+## 📚 Shared Engineering References (`.agents/references/`)
 
-Master validation scripts that orchestrate skill-level scripts.
+Standardized quality checklists used across skills and agents:
 
-### Master Scripts
-
-| Script          | Purpose                                 | When to Use              |
-| --------------- | --------------------------------------- | ------------------------ |
-| `checklist.py`  | Priority-based validation (Core checks) | Development, pre-commit  |
-| `verify_all.py` | Comprehensive verification (All checks) | Pre-deployment, releases |
-
-### Usage
-
-```bash
-# Quick validation during development
-python .agents/scripts/checklist.py .
-
-# Full verification before deployment
-python .agents/scripts/verify_all.py . --url http://localhost:3000
-```
-
-### What They Check
-
-**checklist.py** (Core checks):
-
-- Security (vulnerabilities, secrets)
-- Code Quality (lint, types)
-- Schema Validation
-- Test Suite
-- UX Audit
-- SEO Check
-
-**verify_all.py** (Full suite):
-
-- Everything in checklist.py PLUS:
-- Lighthouse (Core Web Vitals)
-- Playwright E2E
-- Bundle Analysis
-- Mobile Audit
-- i18n Check
-
-For details, see [scripts/README.md](scripts/README.md)
-
----
-
-## 📊 Statistics
-
-| Metric              | Value                             |
-| ------------------- | --------------------------------- |
-| **Total Agents**    | 20 (1 major upgrade in 2026.5.13) |
-| **Total Skills**    | 45 (+7 new in 2026.5.13)          |
-| **Total Workflows** | 13 (+2 new in 2026.5.13)          |
-| **Total Scripts**   | 2 (master) + 16 (skill-level)     |
-| **Coverage**        | ~95% web/mobile + orchestration   |
-| **Token Efficiency**| Reduced via conditional skill loading |
-
----
-
-## 🔗 Quick Reference
-
-| Need     | Agent                 | Skills                                |
-| -------- | --------------------- | ------------------------------------- |
-| Web App  | `frontend-specialist` | nextjs-react-expert, frontend-design |
-| API      | `backend-specialist`  | api-patterns, nodejs-best-practices   |
-| Mobile   | `mobile-developer`    | mobile-design                         |
-| Database | `database-architect`  | database-design                       |
-| Security | `security-auditor`    | vulnerability-scanner                 |
-| Testing  | `test-engineer`       | testing-patterns, webapp-testing      |
-| Debug    | `debugger`            | systematic-debugging                  |
-| Plan     | `project-planner`     | brainstorming, plan-writing           |
+1. `accessibility-checklist.md` — WCAG 2.2 AA accessibility audit guide
+2. `definition-of-done.md` — Rigorous completion criteria before merge
+3. `observability-checklist.md` — Logging, metrics, tracing, and alerting standards
+4. `orchestration-patterns.md` — Multi-agent coordination protocols & anti-patterns
+5. `performance-checklist.md` — Web Vitals targets & bundle budgets
+6. `security-checklist.md` — OWASP Top 10, authorization, input validation
+7. `testing-patterns.md` — Unit, integration, contract, and E2E test patterns
