@@ -148,6 +148,7 @@ File to edit: UserService.ts
 
 | Agent | Script | Command |
 |-------|--------|---------|
+| **frontend-specialist** | UI/UX Pro Max | `python .agents/skills/ui-ux-pro-max/scripts/search.py "<query>" --design-system` |
 | **frontend-specialist** | UX Audit | `python .agents/skills/frontend-design/scripts/ux_audit.py .` |
 | **frontend-specialist** | A11y Check | `python .agents/skills/frontend-design/scripts/accessibility_checker.py .` |
 | **backend-specialist** | API Validator | `python .agents/skills/api-patterns/scripts/api_validator.py .` |

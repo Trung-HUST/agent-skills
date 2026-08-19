@@ -9,7 +9,7 @@
 AG Kit is a modular system consisting of:
 
 - **20 Specialist Agents** - Role-based AI personas (1 major upgrade in 2026.5.13)
-- **45 Skills** - Domain-specific knowledge modules with conditional loading
+- **52 Skills** - Domain-specific knowledge modules with conditional loading
 - **13 Workflows** - Slash command procedures
 
 ---
@@ -20,7 +20,7 @@ AG Kit is a modular system consisting of:
 .agents/
 ├── ARCHITECTURE.md          # This file
 ├── agent/                  # 20 Specialist Agents
-├── skills/                  # 45 Skills (with conditional loading)
+├── skills/                  # 52 Skills (with conditional loading)
 ├── workflows/               # 13 Slash Commands
 ├── rules/                   # Global Rules
 ├── memory/                  # Persistent Memory (2026.5.13)
@@ -58,18 +58,25 @@ Specialist AI personas for different domains.
 
 ---
 
-## 🧩 Skills (45)
+## 🧩 Skills (52)
 
 Modular knowledge domains that agents can load on-demand based on task context. Each skill has a `when_to_use` frontmatter field for conditional/intelligent loading.
 
-### Frontend & UI
+### Frontend, UI & Design
 
 | Skill                   | Description                                                           |
 | ----------------------- | --------------------------------------------------------------------- |
+| `ui-ux-pro-max`         | UI/UX design intelligence (192 reasoning rules, 79 styles, 22 stacks)  |
+| `frontend-design`       | UI/UX patterns, design systems                                        |
 | `nextjs-react-expert`   | React & Next.js performance optimization (Vercel - 58 rules)          |
 | `web-design-guidelines` | Web UI audit - 100+ rules for accessibility, UX, performance (Vercel) |
 | `tailwind-patterns`     | Tailwind CSS v4 utilities                                             |
-| `frontend-design`       | UI/UX patterns, design systems                                        |
+| `ui-styling`            | shadcn/ui components, Tailwind CSS styling & canvas visual design     |
+| `design-system`         | Token architecture, component specifications & presentations          |
+| `banner-design`         | Multi-format creative banner system (social, ads, web, print)         |
+| `brand`                 | Brand voice, visual identity & messaging consistency                  |
+| `design`                | Unified design workflows (logo, CIP, slides, banners, icons, mockups) |
+| `slides`                | Strategic HTML presentation design with Chart.js & data visualization |
 
 ### Backend & API
 
