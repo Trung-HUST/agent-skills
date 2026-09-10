@@ -1,6 +1,6 @@
 {
   "name": "agent-skills-init",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Standalone package for agent skills like @vudovn/ag-kit init",
   "main": "index.js",
   "bin": {
